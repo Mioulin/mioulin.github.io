@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Zalina Dezhina</title>
+<meta name="claude:search" content="Personal portfolio site of computational neuroscientist Zalina Dezhina. A cinematic night scene of a woman in a hoodie coding beside her white puppy, and a live graph that turns a brain network into an artificial one. Essays and quotations on intelligence and altered states, AI and neuroscience projects, an interactive chaos demo and publications. Two interactive essays: what a brain state is, and a 3D cortex that unfolds into gradient space.">
+<meta name="description" content="Computational neuroscientist studying minds, natural and artificial.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta property="og:image" content="https://mioulin.github.io/assets/profile.jpg"><meta property="og:title" content="Zalina Dezhina"><meta property="og:description" content="Computational neuroscientist studying minds, natural and artificial.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head><body>
+<div data-view="home">
+<header id="top">
+  <img class="scene" src="assets/scene.jpg" alt="Zalina in a grey hoodie coding at night, lit by the monitor, with her white puppy Yuki sitting on the desk beside the screen">
+  <canvas id="brain" role="img" aria-label="A moving graph: one hundred connected brain regions unfold into the layers of an artificial neural network"></canvas>
+  <nav><a href="https://github.com/Mioulin">@Mioulin</a><span><a href="#questions">Ideas</a><a href="#research">Essays</a><a href="#work">Work</a><a href="#papers">Papers</a><a href="https://github.com/Mioulin">GitHub</a></span></nav>
+  <div class="intro">
+    <h1>Zalina Dezhina</h1>
+    <p>Computational neuroscientist, PhD King's College London. I study minds, the kind we have and the kind we are starting to build.</p>
+    <p class="go"><a class="btn" href="https://huggingface.co/spaces/mioulin/synapse">Try SYNAPSE</a><a class="btn line" href="#work">See the work</a></p>
+  </div>
+</header>
+
+<section class="note"><div class="in">
+  <h2>We are lucky to live in the age when humanity first gained the power to create other forms of intelligence.</h2>
+  <p class="duty">With the wonder comes an understanding of the immense responsibility this places on us.</p>
+  <div class="two">
+  <div class="play"><button id="pp">Pause</button><p>The graph above the desk starts as a brain: a hundred regions, wired by how they act together. Then the same hundred points unfold into an artificial network.</p>
+    <label for="t">Brain</label><input id="t" type="range" min="0" max="100" value="50"><label for="t">Machine</label></div></div>
+</div></section>
+
+<section id="questions"><div class="in">
+  <div><h2>We probably cannot fit our own reasoning in our heads.</h2>
+  <blockquote class="q"><p>We find that we do not actually exert any control over the next thought we will think.</p><cite><a href="https://www.nybooks.com/articles/1980/05/29/who-am-i-anyway/">Douglas Hofstadter, Who Am I Anyway?, 1980</a></cite></blockquote></div>
+  <div class="asks">
+    <h3>How do we plan to measure intelligence, when we have yet to find a convincing way to measure human genius?</h3>
+    <p>Every benchmark is a theory of mind in disguise. It decides in advance what counts as thinking, then reports how much of it was found.</p>
+    <h3>And how do we decide to release systems whose consequences cannot be fully foreseen?</h3>
+    <p>Not by waiting for certainty. By knowing what we measured, what we did not, and who carries the risk if we are wrong.</p>
+  </div>
+</div></section>
+
+<section id="research"><div class="in">
+  <h2>Two ideas I keep coming back to</h2>
+  <div class="cards">
+    <a class="c1" href="#brain-state"><svg viewBox="0 0 560 260" aria-hidden="true"><path d="M0 226H560V260H0z" fill="#3a2116"/><g fill="none" stroke="#7edcf0" stroke-width="3" stroke-linecap="round" opacity=".45" stroke-dasharray="3 9"><path d="M210 120C170 40 90 60 60 226M210 120C190 70 150 90 130 226M210 120C240 20 300 60 310 226M210 120C230 110 270 150 270 226"/></g><path d="M210 120C290-30 430 10 480 226" fill="none" stroke="#7edcf0" stroke-width="5"/><path d="M210 120L252 60" stroke="#f3f6f8" stroke-width="4"/><path d="M260 48l-2 20-14-10z" fill="#f3f6f8"/><circle cx="210" cy="120" r="17" fill="#ffa05c"/></svg><h3>What is a brain state?</h3><p>A photograph of a thrown ball cannot tell you where it lands. Neither can a snapshot of a brain, or of a language model.</p><b>Read the essay</b></a>
+    <a class="c2" href="#gradients"><img src="assets/gradient.jpg" alt="Human cortex coloured from sensory regions to the default mode network"><h3>The brain as a landscape</h3><p>No borders, only slopes: how the cortex becomes a map running from sensation to imagination.</p><b>Read the essay</b></a>
+  </div></div></section>
+
+<main id="work"><div class="in">
+  <h2>Work</h2>
+  <div class="creed"><p>I’ve spent my life studying human intelligence and consciousness. Now I have the extraordinary opportunity to help create other forms of intelligence while we’re still unravelling the mystery of our own consciousness.</p><p>I think I could happily spend the rest of my life guiding their development, knowing how deeply it matters for the future of humanity.</p></div>
+
+  <article class="big">
+    <div><h3>SYNAPSE</h3>
+      <p>Can you trace a scientific answer back to the passage that supports it? A research prototype for genomics and neuroscience: it retrieves papers, has specialist reviewers pick the evidence, then checks every claim against the excerpt it cites.</p>
+      <p class="links"><a href="https://huggingface.co/spaces/mioulin/synapse">Live demo</a><a href="https://github.com/Mioulin/synapse">Code</a></p></div>
+    <ol class="flow"><li><b>Question</b>routed to one or both fields</li><li><b>Retrieval</b>BM25 over 24 open papers, or live Europe PMC</li><li><b>Two reviewers</b>genomics and neuroscience, independently</li><li><b>Claim check</b>source, numbers and causal wording</li><li class="end"><b>Report</b>accepted claims only</li></ol>
+    <div class="fig"><h4>Right paper cited, out of 5 questions</h4><div id="syn"></div><small>Five questions built around known papers, same evidence for both approaches.</small></div>
+  </article>
+
+  <article><div><h3>Hybrid SSM lab</h3>
+      <p>Where should the attention block sit in a Mamba-2 stack? Readable building blocks for state space, attention and mixture-of-experts hybrids aimed at genomic sequences, plus an agentic architecture search that logs every decision.</p>
+      <p class="links"><a href="https://github.com/Mioulin/hybrid-ssm-lab">Code</a></p></div>
+    <div class="fig"><h4>Recall accuracy by layout</h4><div class="seg" role="group" aria-label="Context length"><button data-l="0" aria-pressed="true">Length 32</button><button data-l="1" aria-pressed="false">64</button><button data-l="2" aria-pressed="false">128</button></div><div id="ssm"></div><small>M is Mamba-2, A is attention. Early single run; chance is 25%.</small></div></article>
+
+  <article><div><h3>Scientific judge calibration</h3>
+      <p>Can a judge be charmed? I keep the facts fixed and change only the manner: longer, or more confident. The reward model turns out to follow style over truth, which is exactly what an evaluator must be tested for.</p>
+      <p class="links"><a href="https://github.com/Mioulin/scientific-judge-calibration">Code</a></p></div>
+    <div class="fig"><h4>Reward model picks the correct answer</h4><div id="jud"></div><small>Controlled synthetic problems, both answer orders. The rewording also changes the answer format.</small></div></article>
+
+  <article><div><h3>Post-training lab</h3>
+      <p>What does a small model gain from supervised fine-tuning, preference optimisation and a learned reward? A full, reproducible pipeline with the protocol fixed in advance and every answer checkable by machine.</p>
+      <p class="links"><a href="https://github.com/Mioulin/scientific-reasoning-post-training-lab">Code</a></p></div>
+    <div class="fig"><h4>Strict accuracy on unseen problems</h4><div id="pos"></div><small>Strict format and numerical accuracy together. Qwen2.5-0.5B-Instruct, synthetic problems. Axis ends at 20%.</small></div></article>
+
+  <article><div><h3>Causal soft sensors</h3>
+      <p>One gas analyser, six sampling points: five are always unobserved. Predict the whole process anyway by fusing a physical model with a recurrent network, using only what was known at the time. It began with forecasting CO₂ in a carbon capture pilot plant.</p>
+      <p class="links"><a href="https://github.com/Mioulin/causal-soft-sensor-benchmark">Benchmark</a><a href="https://github.com/Mioulin/co2-soft-sensor-hybrid-forecasting">CO₂ forecasting</a></p></div>
+    <div class="fig"><h4>Error 12 steps ahead, lower is better</h4><div id="sen"></div><small>RMSE, dimensionless, simulated plant.</small></div></article>
+</div></main>
+
+<section id="stability"><div class="in">
+  <div><h2>Where reality has an edge</h2>
+    <p>Psychedelics loosen the order the brain imposes on the world. The same person, the same room, another reality. What we call the real may be the brain's most stable guess, and altered states let us watch that guess come undone.</p>
+    <blockquote><p>Our normal waking consciousness, rational consciousness as we call it, is but one special type of consciousness, whilst all about it, parted from it by the filmiest of screens, there lie potential forms of consciousness entirely different.</p><cite>William James, The Varieties of Religious Experience, 1902</cite></blockquote>
+    <p>My PhD followed the brain through these states as a path in a space of few dimensions. The Lyapunov exponent λ tells whether such a path holds or comes apart. I am now carrying the same question over to the reasoning of language models.</p>
+    <p class="links"><a href="https://github.com/Mioulin/Lyapunov">Lyapunov toolkit</a><a href="https://github.com/Mioulin/lsd-music-gradients">LSD and music</a></p></div>
+  <div class="toy"><canvas id="lor" role="img" aria-label="Two Lorenz system paths started almost together"></canvas><div>
+    <p id="lam" aria-live="polite"></p>
+    <label for="rho">Push the system: ρ <output id="rn" for="rho">28</output></label><input id="rho" type="range" min="5" max="40" value="28" step="0.5">
+    <small>Two worlds that began almost identical. Lorenz system, computed in your browser.</small></div>
+  </div>
+</div></section>
+
+<section class="gibson"><div class="in"><blockquote><p>Lines of light ranged in the nonspace of the mind, clusters and constellations of data. Like city lights, receding...</p><cite>William Gibson, Neuromancer, 1984</cite></blockquote></div></section>
+
+<section id="papers"><div class="in">
+  <div><h2>PhD and papers</h2>
+    <p class="lead">Thesis: <i>Complex Brain Dynamics in the Gradient Space</i>, King's College London. How whole-brain activity moves through a few interpretable dimensions: at rest, with music and under LSD.</p>
+    <p class="links"><a href="https://github.com/Mioulin/kcl-phd">Thesis repository</a><a href="https://github.com/Mioulin/Music-fMRI-Encoding-LSD-Audio-Tracking">Music encoding</a></p></div>
+  <ul class="pubs">
+    <li><a href="https://doi.org/10.1371/journal.pcbi.1011571">Establishing brain states in neuroimaging data</a><span>Dezhina et al. PLOS Computational Biology, 2023</span></li>
+    <li><b>Selection entropy: the information hidden within neuronal patterns</b><span>Fagerholm, Dezhina, Moran, Friston, Turkheimer, Leech. Physical Review Research, 2023</span></li>
+    <li><b>A primer on entropy in neuroscience</b><span>Fagerholm, Dezhina, Moran, Turkheimer, Leech. Neuroscience &amp; Biobehavioral Reviews, 2023</span></li>
+  </ul>
+  <div class="more"><h3>Also on GitHub</h3><ul id="more"></ul></div>
+</div></section>
+
+</div>
+
+<article class="essay" data-view="brain-state" hidden>
+<div class="ehead apr"><nav class="in2"><a href="#">Zalina Dezhina</a><span><a href="#gradients">The brain as a landscape</a><a href="#work">Work</a></span></nav><div class="in2 hero2">
+  <div><h1>What is a brain state?</h1><p class="lede">Here is a ball in mid-air. Can you tell me where it will land?</p>
+  <div class="seg" id="know" role="group" aria-label="What you know"><button data-k="0" aria-pressed="true">Position only</button><button data-k="1" aria-pressed="false">Add velocity</button></div>
+  <p id="knowtext" aria-live="polite">Position alone: many futures fit the same photograph.</p></div>
+  <canvas id="ball" role="img" aria-label="A ball in mid-air with its possible trajectories"></canvas>
+</div></div>
+<div class="in2 body">
+  <section><h2>A word everyone uses and no one shares</h2><div>
+    <p>Ask five neuroscientists for a brain state and you may hear five answers: the membrane potential of a neuron, a pattern of blood oxygenation, a voltage in the EEG, a level of wakefulness, a mood. Each is useful. None tells you when the description is complete.</p>
+    <p>Physics settled this long ago. From a pendulum to a quantum field, a state means one thing: <b>enough information about now to determine what comes next.</b> For the ball it is position and velocity. Leave out velocity and you have a picture. Add the ball's colour and you have clutter. The definition tells you what to keep and what to throw away.</p>
+    <p>My colleagues and I asked what happens if we hold the brain to the same standard.</p>
+    <blockquote class="q"><p>The atoms come into my brain, dance a dance, then go out; always new atoms but always doing the same dance, remembering what the dance was yesterday.</p><cite><a href="https://calteches.library.caltech.edu/1575/">Richard Feynman, The Value of Science, 1955</a></cite></blockquote></div></section>
+  <section class="wide"><h2>The map of approaches</h2>
+    <p class="lead">Every method answers the question before the data arrive, by choosing what a state may look like.</p>
+    <div class="ways">
+      <div><h3>States as levels</h3><p>Wakefulness, sleep, anaesthesia. Close to the clinic and to experience, but coarse: two very different minds can share one level.</p></div>
+      <div><h3>States as clusters</h3><p>Slide a window over the scan, group similar moments, count visits. Simple and visual. The window length and the number of clusters come from us, not from the brain.</p></div>
+      <div><h3>States as hidden causes</h3><p>Hidden Markov models infer discrete states and the odds of switching between them. Timing comes from the data; the assumption is that the mind moves in jumps.</p></div>
+      <div class="me"><h3>States as sufficient information</h3><p>Write equations of motion and let the evidence decide what must be known now to predict what follows. This is the path we took. It asks more of the data and gives back a definition.</p></div>
+    </div></section>
+  <section><h2>How much past does the present need?</h2><div>
+    <p>The test compares two worlds. In the first, activity changes according to where it is now. In the second, you also need to know how fast it is already moving, so the recent past leaks into the state.</p>
+    <div class="eq"><p><i>dx/dt = Ax + Cu + ω</i>First order. State: the signal, the input, the noise.</p><p><i>d²x/dt² = Ax + B dx/dt + Cu + ω</i>Second order. The state gains one more axis: the rate of change.</p></div>
+    <p>The brain has far too many parts to write this for each one, so we first gave it coordinates. Every moment of an fMRI scan was compared with three <a href="#gradients">gradients of cortical organisation</a>. A scan became a path through a space of three dimensions.</p>
+    <p>Dynamic causal modelling then fitted both worlds to each person. The judge was variational free energy: accuracy minus complexity. A richer model wins only if it explains enough to pay for its extra parts. On synthetic signals with a known answer, the method recovered the right order every time.</p></div></section>
+  <section class="wide"><h2>At rest the brain lives in the present. At work it carries its past.</h2>
+    <div class="two"><div class="fig"><h4>People best described by each kind of dynamics</h4>
+      <div class="split"><span>Rest</span><div><i style="width:90%">about 90% first order</i><i class="s"></i></div></div>
+      <div class="split"><span>Working memory task</span><div><i style="width:45%">first order</i><i class="s">about 55% second</i></div></div></div>
+    <div><p>At rest, knowing the present was enough for most people. During a working memory task a slim majority needed the second-order model: history had become part of the state. When we shuffled regions in time and broke their coordination, that majority disappeared.</p>
+    <p>I find this beautiful. Holding something in mind may be exactly this: letting the past keep a seat in the present.</p></div></div></section>
+  <section><h2>What the method makes you think about</h2><div>
+    <p><b>The instrument shapes the state.</b> fMRI is slow. A state found at this tempo is the state of a slow observer; a faster one, such as MEG, may need more terms.</p>
+    <p><b>Memory and smoothness look alike.</b> Signals that call for second-order models are also more autocorrelated. Whether that is a confound or the very mark of memory is a question worth keeping open.</p>
+    <p><b>Coordinates are a choice.</b> Three gradients keep the broad geometry and lose the local detail. A state is always a state in some space.</p>
+    <p><b>Prediction is not origin.</b> The model says what information you need. It does not say where in the brain that information was made.</p></div></section>
+  <section class="wide ai"><h2>Now ask the same of a language model</h2>
+    <blockquote class="q big"><p>How convincing does the illusion of understanding have to be before you stop calling it an illusion?</p><cite><a href="https://www.newyorker.com/magazine/2025/11/10/the-case-that-ai-is-thinking">James Somers, The New Yorker, 2025</a></cite></blockquote>
+    <p class="lead">What must be known now to determine its next step? The architectures give strikingly different answers.</p>
+    <ul id="mem"></ul>
+    <div class="ways three">
+      <div><h3>Architecture as a theory of memory</h3><p>A state space model such as Mamba compresses the past into a vector of fixed size: a state in the physicist's sense. A transformer keeps the context and looks back at it, so its state grows with every token. Hybrids mix the two. My <a href="https://github.com/Mioulin/hybrid-ssm-lab">hybrid SSM lab</a> asks where in the stack the looking back should happen.</p></div>
+      <div><h3>Evaluation beyond the snapshot</h3><p>A benchmark answer is a photograph of the ball. Two models can give the same answer and be heading to different places. To evaluate a system that acts over time, we need its velocity: how it drifts, recovers, or loops when nudged.</p></div>
+      <div><h3>Knowing when a state is complete</h3><p>For an agent, the weights are not the state. Neither is the prompt. Add memory, tools and the world it has already changed. A safety claim about an agent is only as good as the state it was made for.</p></div>
+    </div>
+    <p class="lead">The brain and the transformer are not the same machine. What travels between them is the question, and a way to let evidence answer it.</p></section>
+  <section><h2>Questions I would like to answer next</h2><div><ul class="qs"><li>Can the order of a model's dynamics be estimated from its hidden activity, as we did for people?</li><li>Does harder reasoning raise that order, the way working memory did?</li><li>Do trajectories <a href="#stability">come apart</a> before the answer goes wrong?</li></ul></div></section>
+  <section><h2>Read further</h2><div><ul class="refs">
+    <li><a href="https://doi.org/10.1371/journal.pcbi.1011571">Dezhina et al. Establishing brain states in neuroimaging data.</a> PLOS Computational Biology, 2023. The original paper.</li>
+    <li>Friston, Harrison, Penny. Dynamic causal modelling. NeuroImage, 2003.</li>
+    <li>Vidaurre, Smith, Woolrich. Brain network dynamics are hierarchically organized in time. PNAS, 2017.</li>
+    <li>Allen et al. Tracking whole-brain connectivity dynamics in the resting state. Cerebral Cortex, 2014.</li>
+    <li>Gu, Dao. Mamba: linear-time sequence modeling with selective state spaces. 2023.</li></ul></div></section>
+</div></article>
+
+<article class="essay" data-view="gradients" hidden>
+<div class="ehead dk"><nav class="in2"><a href="#">Zalina Dezhina</a><span><a href="#brain-state">What is a brain state?</a><a href="#work">Work</a></span></nav><div class="in2">
+  <h1>The brain as a landscape</h1><p class="lede">Watch the cortex take its colour from what each point is connected to, then let go of anatomy and settle into the space of its own connections.</p>
+  <div class="stage"><canvas id="cortex" role="img" aria-label="A rotating human cortex that takes on the colours of its principal gradient and unfolds into a two-dimensional map"></canvas>
+    <div id="axes" aria-hidden="true"><span class="l">Sensing and moving</span><span class="r">Default mode</span><span class="t">Vision</span><span class="b">Movement and touch</span></div></div>
+  <div class="ctl"><button id="cp">Pause</button><input id="st" type="range" min="0" max="200" value="0" aria-label="From cortex to gradient space"><div class="ticks"><span>Cortex</span><span>Gradient</span><span>Gradient space</span></div></div>
+  <div id="nets" role="group" aria-label="Highlight a network"></div>
+  <small>Drag to turn. Each point is a place on the cortex. Horizontal: first gradient. Vertical: second gradient. Surface and gradient maps from the open <a href="https://github.com/MICA-MNI/BrainSpace">BrainSpace</a> toolbox.</small>
+</div></div>
+<div class="in2 body">
+  <section><h2>From borders to slopes</h2><div>
+    <p>For more than a century we drew the brain as a political map: areas, borders, names. The map works, and it hides something. Neighbouring regions blend into each other, and distant ones can behave as if they were the same place.</p>
+    <p>A gradient asks a different question. Not which region is this, but <b>how similar is this point to every other point, by the company it keeps?</b> Order the cortex by that similarity and a continuous axis appears, like altitude on a landscape.</p></div></section>
+  <section class="cite2"><h2>The work that changed the picture</h2><div>
+    <p>In 2016 Daniel Margulies and colleagues showed that the strongest of these axes runs from regions that sense and move to the default mode network, the regions most engaged when we remember, imagine and think about ourselves and others.</p>
+    <p>The peaks of that network sit about as far as the cortical surface allows from the primary sensory and motor areas. A related axis appears in the macaque. Abstract thought, in this picture, grows where the brain is furthest from the immediate world.</p>
+    <p class="paper"><a href="https://doi.org/10.1073/pnas.1608282113">Situating the default-mode network along a principal gradient of macroscale cortical organization</a>Margulies, Ghosh, Goulas, Falkiewicz, Huntenburg, Langs, Bezgin, Eickhoff, Castellanos, Petrides, Jefferies, Smallwood. PNAS, 2016</p></div></section>
+  <section class="wide"><h2>How a gradient is made</h2>
+    <div class="two"><div class="matbox"><canvas id="mat" width="100" height="100" role="img" aria-label="Similarity of 100 brain regions"></canvas><div class="seg" id="sort" role="group" aria-label="Order of regions"><button data-o="0" aria-pressed="false">Atlas order</button><button data-o="1" aria-pressed="true">Gradient order</button></div><small>One hundred regions compared with each other, from the scans I work with. The numbers never change, only the order.</small></div>
+    <ol class="steps"><li><b>Listen.</b> Record activity across the cortex and correlate every place with every other.</li><li><b>Compare profiles.</b> Two places are alike if they are connected to the same partners, even when they are far apart.</li><li><b>Walk.</b> Imagine a random walker stepping between similar places. Diffusion maps measure how easily it gets from one to another.</li><li><b>Read the axes.</b> The slowest directions of that walk are the gradients. Each place receives a coordinate on every one.</li></ol></div></section>
+  <section class="wide"><h2>Why diffusion maps, and what else you could use</h2>
+    <div class="ways three"><div class="me"><h3>Diffusion maps</h3><p>Distances reflect many paths through the data, so single noisy links matter less. The axes are ordered and the global shape holds. This is what my thesis uses.</p></div><div><h3>PCA</h3><p>Fast, linear, easy to explain and to project new data into. A strong baseline, though curved structure gets flattened.</p></div><div><h3>UMAP and t-SNE</h3><p>Excellent at showing local neighbourhoods. Distances between far groups are hard to interpret, so I would not use them as coordinates for dynamics.</p></div></div></section>
+  <section><h2>A coordinate system for experience</h2><div>
+    <p>Once the axes exist, any moment of brain activity can be placed on them. A scan becomes a journey: towards the senses, towards the inner world, and back. That is how I arrived at <a href="#brain-state">brain states</a> as positions and movements rather than labels.</p>
+    <p>It also gives a language for altered states. Published work on LSD and psilocybin describes the principal gradient contracting: the distance between perceiving and imagining grows shorter. My thesis brings music into that space and asks how sound moves the brain when the landscape itself has shifted.</p></div></section>
+  <section class="wide ai"><h2>What a landscape could show us about AI</h2>
+    <blockquote class="q big"><p>My worry is not that these models are similar to us. It's that we are similar to these models.</p><cite><a href="https://www.newyorker.com/magazine/2025/11/10/the-case-that-ai-is-thinking">Uri Hasson, Princeton neuroscientist, in The New Yorker, 2025</a></cite></blockquote>
+    <div class="ways three"><div><h3>Do models have an axis like ours?</h3><p>The recipe needs only a similarity matrix, so it can be run on the units of a network. Would the main axis also run from the raw input to the abstract, or somewhere we have no name for?</p></div><div><h3>A common space for comparison</h3><p>Two models have no matching neurons, just as two people do not. Gradients compare them by the shape of their relations and make it possible to align a brain with a model.</p></div><div><h3>Watching a thought move</h3><p>Project each token's hidden state on such axes and a chain of reasoning becomes a path. Then the tools of dynamics apply: where does it linger, where does it turn, where does it lose its way?</p></div></div>
+    <p class="lead">These are hypotheses I want to test. A gradient is a summary: it shows the shape of the land and not every street, and which end we call the top is up to us.</p></section>
+  <section><h2>Read further</h2><div><ul class="refs">
+    <li><a href="https://doi.org/10.1073/pnas.1608282113">Margulies et al. Situating the default-mode network along a principal gradient.</a> PNAS, 2016</li>
+    <li><a href="https://doi.org/10.1016/j.tics.2017.11.002">Huntenburg, Bazin, Margulies. Large-scale gradients in human cortical organization.</a> Trends in Cognitive Sciences, 2018</li>
+    <li><a href="https://doi.org/10.1038/s42003-020-0794-7">Vos de Wael et al. BrainSpace: a toolbox for the analysis of macroscale gradients.</a> Communications Biology, 2020</li>
+    <li><a href="https://doi.org/10.1016/j.acha.2006.04.006">Coifman, Lafon. Diffusion maps.</a> Applied and Computational Harmonic Analysis, 2006</li>
+    <li>Girn et al. Serotonergic psychedelic drugs LSD and psilocybin reduce the hierarchical differentiation of unimodal and transmodal cortex. NeuroImage, 2022</li>
+    <li><a href="https://github.com/Mioulin/lsd-music-gradients">My gradient analysis code</a> and <a href="https://github.com/Mioulin/kcl-phd">thesis repository</a></li></ul></div></section>
+</div></article>
+
+<footer id="contact"><div class="hello">
+  <h2>I would like AI to know what it does not know.</h2>
+  <p>Socrates thought wisdom starts there. I came to AI from neuroscience, and I work on the practical side of that idea: tools that show their evidence, and tests that tell a right answer from a confident one.</p>
+  <p class="cta">If you care about AI that is safe, honest and useful to people, I am here to help.</p>
+  <p class="line"><a class="btn" href="https://linkedin.com/in/zalina-dezhina">Drop me a line</a></p>
+  <p class="reach"><a href="https://linkedin.com/in/zalina-dezhina">LinkedIn</a><a href="https://github.com/Mioulin">GitHub</a><a href="https://huggingface.co/mioulin">Hugging Face</a></p>
+</div></footer>
+<script src="assets/graph.js"></script>
+<script src="assets/cortex.js"></script>
+<script src="assets/site.js"></script>
+</body></html>
